@@ -1,0 +1,6 @@
+{
+  "name": "Personal LMS Desktop",
+  "description": "Standalone desktop application for self-directed personal learning management with local data storage, step-by-step lesson wizard, in-app document reader, auto-graded quizzes, and automated trend analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
